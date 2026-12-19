@@ -1,1 +1,1 @@
-Message from two different branches
+Change from feature branch
